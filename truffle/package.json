@@ -1,0 +1,21 @@
+{
+  "name": "truffle-0g-deployment",
+  "version": "1.0.0",
+  "description": "Truffle deployment scripts for 0G Testnet V3",
+  "scripts": {
+    "test": "truffle test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.0",
+    "@truffle/hdwallet-provider": "^2.1.15",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@openzeppelin/test-helpers": "^0.5.16",
+    "chai": "^4.3.10",
+    "truffle": "^5.11.5"
+  }
+}
