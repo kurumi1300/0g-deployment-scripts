@@ -110,7 +110,7 @@ $ anvil
 ### Deploy
 
 ```shell
-$ forge script script/DeployMyToken.s.sol:DeployMyToken --rpc-url <your_rpc_url> --private-key <your_private_key>
+$ forge script script/DeployMyToken.s.sol:DeployMyToken --rpc-url <your_rpc_url> --broadcast --legacy
 ```
 
 ### Cast
