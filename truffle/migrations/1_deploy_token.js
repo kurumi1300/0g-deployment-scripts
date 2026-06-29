@@ -1,6 +1,6 @@
 const MyToken = artifacts.require("MyToken");
+const { DEPLOYMENT_DEFAULTS } = require("../../shared/config/network");
 
 module.exports = function (deployer) {
-  const initialSupply = 1000000; // Example initial supply
-  deployer.deploy(MyToken, initialSupply);
-}; 
+  deployer.deploy(MyToken, DEPLOYMENT_DEFAULTS.initialSupply);
+};
