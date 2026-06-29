@@ -2,10 +2,11 @@
 
 This directory contains an example of deploying an ERC20 token (`MyToken.sol`) to the 0G Testnet V3 (Chain ID: 16601) using Hardhat.
 
+The contract source lives in [`../shared/contracts/`](../shared/contracts/) and network configuration uses [`../shared/config/network.js`](../shared/config/network.js).
+
 ## Prerequisites
 
 *   Node.js and npm
-*   Hardhat (`npm install --save-dev hardhat`)
 
 ## Setup
 
@@ -13,14 +14,14 @@ This directory contains an example of deploying an ERC20 token (`MyToken.sol`) t
     ```bash
     npm install
     ```
-2.  Create a `.env` file in this directory (`hardhat/.env`) by copying the example:
+2.  Create a `.env` file in this directory (`hardhat/.env`) by copying the shared example:
     ```bash
-    cp .env.example .env
+    cp ../shared/.env.example .env
     ```
 3.  Edit the `.env` file and add your private key and the 0G Testnet V3 RPC URL:
     ```dotenv
     PRIVATE_KEY="YOUR_PRIVATE_KEY_HERE_WITHOUT_0x"
-    RPC_URL="https://rpc-testnet.0g.ai"
+    RPC_URL="https://evmrpc-testnet.0g.ai"
     ```
     **Important:**
     *   Ensure the private key corresponds to an account with funds on the 0G Testnet V3.
